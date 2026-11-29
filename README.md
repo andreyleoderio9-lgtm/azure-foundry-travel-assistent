@@ -59,4 +59,4 @@ python tools-app.py
 
 - *"What's happening in San Francisco next month?"* *(aciona `web_search`)*
 - *"What hotels does Margie's Travel offer there?"* *(aciona `file_search` nos folhetos PDF)*
--
+
